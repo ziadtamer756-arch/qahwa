@@ -1,0 +1,155 @@
+{
+  "version": "1.0.0",
+  "retrieved": "2026-12-16",
+  "disclaimer_ar": "الأرقام دي مراجع سوقية (anchors) مش حقائق. مصدرها مكتوب تحت كل رقم، وبتتغير. السعر النهائي قرارك.",
+  "disclaimer_en": "These are market anchors, not facts. Each number carries its source and date, and they drift. The final price is your call.",
+  "sources": [
+    {
+      "id": "salarycalc2026",
+      "title": "Freelance Hourly Rate 2026: Complete Guide with Industry Rates (table of 12 industries x 3 levels)",
+      "url": "https://salarycalc.me/freelance-hourly-rate-2026-complete-guide/",
+      "date": "2026-06-19",
+      "note": "USD hourly, global/US-oriented survey compilation."
+    },
+    {
+      "id": "gde-q4-2026",
+      "title": "Freelance Design Rate Index, Q4 2026 (U.S. medians vs marketplace medians)",
+      "url": "https://graphicdesigneye.com/freelance-design-rate-index/",
+      "date": "2026-11-30",
+      "note": "US freelance graphic designer median $65/h, UX $100/h, product $101/h; largest global marketplace median $25/h."
+    },
+    {
+      "id": "mostaql-live",
+      "title": "Mostaql (مستقل) open projects, visual identity category - client budgets observed",
+      "url": "https://mostaql.com/projects/skill/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
+      "date": "2026-12-16",
+      "note": "Three live identity projects on 2026-12-16 carried client budgets of USD 100-250 for 4-10 days of work. Client-side budget floor, not a freelancer rate."
+    },
+    {
+      "id": "payoneer",
+      "title": "Payoneer Freelancer Insights Report (2,000+ freelancers, 122 countries)",
+      "url": "https://www.payoneer.com/resources/business/the-payoneer-2023-freelancer-insights-report/",
+      "date": "2024-09-02",
+      "note": "Global survey of freelance income; widely cited global average lands in the USD 21-28/h range."
+    }
+  ],
+  "rate_bands": [
+    {
+      "id": "mena_entry",
+      "ar": "السوق العربي - مبتدئ",
+      "en": "Arabic-market, beginner",
+      "usd_hour": [
+        4,
+        8,
+        14
+      ],
+      "sources": [
+        "mostaql-live",
+        "salarycalc2026"
+      ],
+      "derivation_ar": "بندجات العملاء المعلنة على مستقل لهوية بصرية (١٠٠-٢٥٠ دولار) ÷ ساعات تقديرية للهوية = ٣-٨ دولار/ساعة كأرضية. المبتدئ اللي بيبني بورتفوليو بيقع حوالين الرقم ده.",
+      "derivation_en": "Observed Mostaql client budgets for identity work (USD 100-250) divided by the team's estimated hours gives a USD 3-8/h floor. Beginners building a portfolio sit near it.",
+      "confidence": "low"
+    },
+    {
+      "id": "mena_mid",
+      "ar": "السوق العربي - خبرة ٢-٥ سنين",
+      "en": "Arabic-market, 2-5 years",
+      "usd_hour": [
+        10,
+        18,
+        30
+      ],
+      "sources": [
+        "mostaql-live",
+        "salarycalc2026"
+      ],
+      "derivation_ar": "نفس الأرضية + عميل خليجي أو شركة بتدفع بالدولار. ده الـband اللي أغلب اللي بيسعّروا من مصر بيقعوا فيه.",
+      "derivation_en": "Same floor plus Gulf or USD-paying clients. Most Egyptian freelancers with a track record land here.",
+      "confidence": "low"
+    },
+    {
+      "id": "global_marketplace",
+      "ar": "سوق عالمي (منصات) - مبتدئ",
+      "en": "Global marketplace, beginner",
+      "usd_hour": [
+        15,
+        25,
+        40
+      ],
+      "sources": [
+        "gde-q4-2026",
+        "salarycalc2026"
+      ],
+      "derivation_ar": "ميديان التصميم على أكبر منصة عالمية ٢٥ دولار/ساعة، والمبتدئ على Upwork من ١٠ لـ٢٥.",
+      "derivation_en": "Median design rate on the largest global marketplace is USD 25/h; entry-level Upwork runs USD 10-25/h.",
+      "confidence": "medium"
+    },
+    {
+      "id": "global_mid",
+      "ar": "سوق عالمي - خبرة",
+      "en": "Global market, experienced",
+      "usd_hour": [
+        40,
+        65,
+        100
+      ],
+      "sources": [
+        "salarycalc2026",
+        "gde-q4-2026"
+      ],
+      "derivation_ar": "جرافيك ديزاين أمريكي ميديان ٦٥ دولار/ساعة، وUX ١٠٠. الأرقام دي بتفترض عميل أمريكي.",
+      "derivation_en": "US graphic design median USD 65/h, UX USD 100/h. These assume a US client.",
+      "confidence": "medium"
+    },
+    {
+      "id": "us_design_top",
+      "ar": "أمريكا - تصميم خبرة عالية",
+      "en": "US, senior design",
+      "usd_hour": [
+        75,
+        100,
+        140
+      ],
+      "sources": [
+        "gde-q4-2026",
+        "salarycalc2026"
+      ],
+      "derivation_ar": "منتج/UX في أمريكا ميديان ١٠٠-١٠١ دولار/ساعة، والخبير في الجدول لحد ١٨٠.",
+      "derivation_en": "US product/UX median USD 100-101/h; the industry table runs to USD 180/h at expert level.",
+      "confidence": "medium"
+    }
+  ],
+  "project_anchors": [
+    {
+      "service": "brand_identity",
+      "region": "mena",
+      "usd_total": [
+        100,
+        175,
+        250
+      ],
+      "confidence": "medium",
+      "sources": [
+        "mostaql-live"
+      ],
+      "note_ar": "٣ مشاريع هوية بصرية معلنة على مستقل يوم ١٦ ديسمبر ٢٠٢٦ كانت ميزانيتها ١٠٠-٢٥٠ دولار. ده سقف ميزانية العميل، مش سعر فريلانسر مسجّل.",
+      "note_en": "Three live identity projects on Mostaql on 2026-12-16 carried USD 100-250 budgets. This is the client-side ceiling, not a recorded freelancer rate."
+    },
+    {
+      "service": "logo",
+      "region": "global",
+      "usd_total": [
+        250,
+        800,
+        2500
+      ],
+      "confidence": "low",
+      "sources": [
+        "gde-q4-2026"
+      ],
+      "note_ar": "المقال نفسه بيقول: مصمم بيسعّر اللوجو ٢٥٠ دولار والتاني ٢٥٠٠. المدى ده هو الملاحظ، مش متوسط.",
+      "note_en": "The source states one designer quotes USD 250 for a logo and the next USD 2,500. That spread is the observation, not an average."
+    }
+  ]
+}

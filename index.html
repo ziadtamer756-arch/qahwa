@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Qahwa — the gap brewer for a freelancing coffee menu</title>
+<meta name="description" content="Qahwa reads a board of freelance listings, brews the gaps nobody prices, and turns them into a coffee menu. Every price needs a human yes." />
+<link rel="stylesheet" href="app.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <div class="brand"><span class="cup">☕</span> Qahwa <small id="brandSub">برّاد الجابز</small></div>
+    <div class="row">
+      <button class="btn ghost small" id="langBtn">EN</button>
+      <button class="btn ghost small" id="resetBtn">↺</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- STEP 1: intake -->
+  <section id="sec-intake">
+    <h1 class="hero" id="heroTitle"></h1>
+    <p class="lead" id="heroLead"></p>
+
+    <div class="card">
+      <h2 id="t-paste"></h2>
+      <p class="sub" id="t-pasteSub"></p>
+      <textarea id="board" spellcheck="false"></textarea>
+      <div class="samples">
+        <span id="t-samples"></span>
+        <button class="btn ghost small" data-sample="mostaql">Mostaql · 16 Dec 2026</button>
+        <button class="btn ghost small" data-sample="design">Design board</button>
+        <button class="btn ghost small" data-sample="dev">Dev board</button>
+      </div>
+      <div class="hint" id="t-formatHint"></div>
+    </div>
+
+    <div class="card">
+      <h2 id="t-who"></h2>
+      <p class="sub" id="t-whoSub"></p>
+      <div class="grid2">
+        <div>
+          <label class="f" id="t-region"></label>
+          <select id="region"></select>
+        </div>
+        <div>
+          <label class="f" id="t-level"></label>
+          <select id="level"></select>
+        </div>
+      </div>
+      <details class="settings">
+        <summary id="t-advanced"></summary>
+        <label class="f" id="t-mode"></label>
+        <select id="mode">
+          <option value="rules">rules</option>
+          <option value="model">model</option>
+        </select>
+        <div id="modelBox" class="hidden">
+          <label class="f" id="t-provider"></label>
+          <select id="provider"></select>
+          <label class="f" id="t-key"></label>
+          <input type="password" id="apiKey" autocomplete="off" placeholder="AIza... / gsk_..." />
+          <div class="hint" id="t-keyHint"></div>
+          <label class="f" id="t-modelName"></label>
+          <input type="text" id="modelName" />
+        </div>
+      </details>
+      <div class="row" style="margin-top:18px">
+        <button class="btn" id="runBtn">▶</button>
+        <span class="small muted" id="t-runNote"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 2: brew -->
+  <section id="sec-brew" class="hidden">
+    <div class="card">
+      <div class="spread">
+        <h2 id="t-timeline"></h2>
+        <span class="chip" id="runChip"></span>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+    <div id="brewOut"></div>
+  </section>
+
+  <!-- STEP 3: menu + checkpoint -->
+  <section id="sec-menu" class="hidden">
+    <div id="menuOut"></div>
+    <div class="card" id="checkpointCard">
+      <h2 id="t-checkpoint"></h2>
+      <p class="sub" id="t-checkpointSub"></p>
+      <label class="rev" style="margin:10px 0 4px;display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)">
+        <input type="checkbox" id="ackGaps" /> <span id="t-ack"></span>
+      </label>
+      <ul class="checklist" id="checklist"></ul>
+      <label class="f" id="t-ownerNote"></label>
+      <input type="text" id="ownerNote" />
+      <div class="row" style="margin-top:16px">
+        <button class="btn" id="publishBtn" disabled>🍽️</button>
+        <span class="small muted" id="t-publishNote"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 4: publish -->
+  <section id="sec-publish" class="hidden">
+    <div id="publishOut"></div>
+  </section>
+
+  <p class="footer-note" id="footerNote"></p>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

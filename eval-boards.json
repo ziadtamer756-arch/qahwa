@@ -1,0 +1,196 @@
+[
+  {
+    "id": "mostaql-2026-12-16",
+    "file": "board-mostaql-2026-12-16.txt",
+    "note": "public listings observed on Mostaql, titles shortened, client names removed",
+    "expect": {
+      "supply": [
+        "media_buying",
+        "sales_outreach",
+        "ads_audit",
+        "landing_page",
+        "copywriting",
+        "reel",
+        "brand_identity"
+      ],
+      "pattern": [
+        "fast_turnaround",
+        "unlimited_revisions",
+        "retainer",
+        "free_sample",
+        "bilingual",
+        "proof_needed"
+      ],
+      "crowded": [
+        "logo",
+        "website",
+        "social_post"
+      ]
+    }
+  },
+  {
+    "id": "design-board",
+    "file": "board-design.txt",
+    "expect": {
+      "supply": [
+        "brand_identity",
+        "social_post",
+        "reel"
+      ],
+      "pattern": [
+        "fast_turnaround",
+        "unlimited_revisions",
+        "retainer",
+        "free_sample",
+        "proof_needed",
+        "bilingual"
+      ],
+      "crowded": [
+        "social_post"
+      ]
+    }
+  },
+  {
+    "id": "dev-board",
+    "file": "board-dev.txt",
+    "expect": {
+      "supply": [
+        "automation"
+      ],
+      "pattern": [
+        "retainer",
+        "fast_turnaround"
+      ],
+      "crowded": [
+        "website",
+        "landing_page"
+      ]
+    }
+  },
+  {
+    "id": "video-board",
+    "text": "مونتاج 5 ريلز لحملة تطبيق\nمنذ ساعة · عرض واحد\nمحتاج 5 ريلز، ومحتاج الشغل مستعجل جدا خلال يومين.\n\nمونتاج فيديو تعريفي بالعربي والإنجليزي\nمنذ 3 ساعات · عرضين\nمحتاج نسختين، عربي وإنجليزي، ومحتاج أشوف شغلك السابق.\n\nمونتاج بودكاست أسبوعي بشكل مستمر\nمنذ يوم · عرض واحد\nمحتاج مونتاج حلقة كل أسبوع، شغل مستمر وتقرير شهري.\n\nمونتاج 30 فيديو قصير للسوشيال\nمنذ يومين · 26 عرض\nمحتاج 30 فيديو قصير.\n\nتعليق صوتي لإعلان\nمنذ 3 أيام · عرض واحد\nمحتاج تعليق صوتي، ومش عارف السعر كام.",
+    "expect": {
+      "supply": [
+        "voiceover"
+      ],
+      "pattern": [
+        "fast_turnaround",
+        "retainer",
+        "bilingual",
+        "proof_needed",
+        "price_transparency"
+      ],
+      "crowded": [
+        "reel"
+      ]
+    }
+  },
+  {
+    "id": "web-board",
+    "text": "مطلوب مطور لاندنج بيدج لحملة\nمنذ ساعة · عرض واحد\nلاندنج بيدج بسيطة، محتاج أعرف السعر قبل ما أبدأ.\n\nتطوير موقع متجر إلكتروني كامل\nمنذ ساعتين · 48 عرض\nمتجر كامل ببوابات دفع.\n\nأتمتة ربط المتجر بالواتساب\nمنذ 4 ساعات · عرض واحد\nمحتاج أتمتة، وشغل مستمر بعد كده للصيانة.\n\nمطلوب مطور لعمل نموذج تفاعلي\nمنذ يوم · 3 عروض\nنموذج تفاعلي لمنصة، محتاج تسليم سريع.\n\nمراجعة كود وإصلاح أداء\nمنذ يوم · عرضين\nمستعجل، محتاج مراجعة سريعة.",
+    "expect": {
+      "supply": [
+        "landing_page",
+        "automation",
+        "prototype_ux"
+      ],
+      "pattern": [
+        "price_transparency",
+        "retainer",
+        "fast_turnaround"
+      ],
+      "crowded": [
+        "website"
+      ]
+    }
+  },
+  {
+    "id": "marketing-board",
+    "text": "إدارة حملات إعلانية لمتجر ملابس\nمنذ ساعة · عرض واحد\nمحتاج ميديا باير، ميزانية شهرية، وتقرير شهري بالنتائج.\n\nمراجعة حسابات إعلانية وضبط التتبع\nمنذ 3 ساعات · عرضين\nمراجعة الحسابات وتفعيل GA4 وPixel.\n\nميديا باير لسوق السعودية\nمنذ 6 ساعات · عرض واحد\nشغل مستمر كل شهر.\n\nكتابة محتوى تسويقي لصفحة هبوط\nمنذ يوم · 30 عرض\nمحتاج كوبي احترافي للصفحة.\n\nإدارة سوشيال ميديا لثلاث صفحات\nمنذ يومين · 22 عرض\nإدارة كاملة، ومحتاج أعرف السعر.",
+    "expect": {
+      "supply": [
+        "media_buying",
+        "ads_audit"
+      ],
+      "pattern": [
+        "retainer",
+        "price_transparency"
+      ],
+      "crowded": [
+        "copywriting",
+        "social_post"
+      ]
+    }
+  },
+  {
+    "id": "empty-board",
+    "text": "محتاج مساعدة في شغل كذا حاجة ومش عارف أبدأ منين",
+    "expect": {
+      "supply": [],
+      "pattern": [],
+      "crowded": []
+    }
+  },
+  {
+    "id": "single-listing",
+    "text": "تصميم لوجو لمشروع صغير\nمنذ ساعة · عرض واحد\nميزانية قليلة، وممكن نعمل عينة مجانية الأول؟",
+    "expect": {
+      "supply": [
+        "logo"
+      ],
+      "pattern": [
+        "free_sample"
+      ],
+      "crowded": []
+    }
+  },
+  {
+    "id": "english-board",
+    "text": "Need a brand identity for a fintech startup\n2 hours ago · 1 proposal\nLooking for a full brand identity, logo and guidelines. Revisions unlimited until we like it.\n\nVideo editing for 10 reels\n5 hours ago · 2 proposals\nNeed 10 reels edited, delivered within 24 hours, ASAP.\n\nLanding page copy in Arabic and English\n1 day ago · 1 proposal\nNeed bilingual copy. How much does it cost?\n\nMonthly SEO retainer\n2 days ago · 1 proposal\nOngoing work, monthly reports.",
+    "expect": {
+      "supply": [
+        "brand_identity",
+        "reel",
+        "copywriting",
+        "seo",
+        "landing_page"
+      ],
+      "pattern": [
+        "unlimited_revisions",
+        "fast_turnaround",
+        "bilingual",
+        "price_transparency",
+        "retainer"
+      ],
+      "crowded": []
+    }
+  },
+  {
+    "id": "crowded-only",
+    "text": "تصميم 10 بوستات سوشيال\nمنذ ساعة · 41 عرض\nمحتاج 10 تصاميم.\n\nتصميم لوجو\nمنذ ساعتين · 33 عرض\nمحتاج لوجو بسيط.\n\nمطلوب مصمم جرافيك\nمنذ 3 ساعات · 25 عرض\nشغل تصميمات متنوعة.",
+    "expect": {
+      "supply": [],
+      "pattern": [],
+      "crowded": [
+        "social_post",
+        "logo"
+      ]
+    }
+  },
+  {
+    "id": "retainer-board",
+    "text": "شغل مستمر شهري لتصميم سوشيال ميديا\nمنذ ساعة · عرض واحد\nمحتاج 20 بوست شهريا بشكل مستمر، وتقرير شهري.\n\nإدارة حسابات إعلانية بشكل مستمر\nمنذ 3 ساعات · عرضين\nإدارة شهرية للحملات، تقرير أسبوعي.\n\nمونتاج أسبوعي لحلقات بودكاست\nمنذ يوم · عرض واحد\nحلقة كل أسبوع، شغل مستمر.",
+    "expect": {
+      "supply": [
+        "social_post",
+        "media_buying",
+        "video_edit"
+      ],
+      "pattern": [
+        "retainer"
+      ],
+      "crowded": []
+    }
+  }
+]

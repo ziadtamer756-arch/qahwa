@@ -1,0 +1,402 @@
+{
+  "version": "1.0.0",
+  "note": "Service taxonomy. Hours are TEAM ESTIMATES (prior), editable by the user in the UI. They are not market data and are labelled as such in the app.",
+  "services": [
+    {
+      "id": "logo",
+      "ar": "لوجو (شعار)",
+      "en": "Logo design",
+      "keywords": [
+        "لوجو",
+        "لوجوو",
+        "شعار",
+        "لوجو احترافي",
+        "logo",
+        "logotype",
+        "wordmark",
+        "mark"
+      ],
+      "hours": {
+        "min": 6,
+        "likely": 10,
+        "max": 16
+      },
+      "unitAr": "لوجو",
+      "unitEn": "logo"
+    },
+    {
+      "id": "brand_identity",
+      "ar": "هوية بصرية كاملة",
+      "en": "Full brand identity",
+      "keywords": [
+        "هوية بصرية",
+        "هويه بصريه",
+        "هوية",
+        "براند",
+        "brand identity",
+        "branding",
+        "visual identity",
+        "brand book"
+      ],
+      "hours": {
+        "min": 24,
+        "likely": 40,
+        "max": 64
+      },
+      "unitAr": "هوية",
+      "unitEn": "identity"
+    },
+    {
+      "id": "social_post",
+      "ar": "بوست سوشيال ميديا",
+      "en": "Social media post",
+      "keywords": [
+        "بوست",
+        "بوستات",
+        "منشور",
+        "منشورات",
+        "تصميمات سوشيال",
+        "سوشيال ميديا",
+        "post",
+        "posts",
+        "social media design",
+        "carousel",
+        "كاروسيل"
+      ],
+      "hours": {
+        "min": 1,
+        "likely": 1.5,
+        "max": 2.5
+      },
+      "perUnit": true,
+      "defaultQty": 10,
+      "unitAr": "بوست",
+      "unitEn": "post"
+    },
+    {
+      "id": "reel",
+      "ar": "ريلز / فيديو قصير",
+      "en": "Short-form video (reel)",
+      "keywords": [
+        "ريل",
+        "ريلز",
+        "فيديو قصير",
+        "تيك توك",
+        "reel",
+        "reels",
+        "short video",
+        "tiktok"
+      ],
+      "hours": {
+        "min": 3,
+        "likely": 5,
+        "max": 8
+      },
+      "perUnit": true,
+      "unitAr": "ريل",
+      "unitEn": "reel"
+    },
+    {
+      "id": "video_edit",
+      "ar": "مونتاج فيديو",
+      "en": "Video editing",
+      "keywords": [
+        "مونتاج",
+        "فيديو",
+        "فيديوها",
+        "editing",
+        "video edit",
+        "promo video",
+        "فيديو برومو"
+      ],
+      "hours": {
+        "min": 6,
+        "likely": 10,
+        "max": 18
+      },
+      "perUnit": true,
+      "unitAr": "فيديو",
+      "unitEn": "video"
+    },
+    {
+      "id": "landing_page",
+      "ar": "لاندنج بيدج",
+      "en": "Landing page",
+      "keywords": [
+        "لاندنج",
+        "لاندينج",
+        "صفحة هبوط",
+        "صفحه هبوط",
+        "landing page",
+        "landing"
+      ],
+      "hours": {
+        "min": 12,
+        "likely": 20,
+        "max": 32
+      },
+      "unitAr": "صفحة",
+      "unitEn": "page"
+    },
+    {
+      "id": "website",
+      "ar": "موقع كامل",
+      "en": "Full website",
+      "keywords": [
+        "موقع",
+        "ويب سايت",
+        "website",
+        "web site",
+        "e-commerce",
+        "shopify"
+      ],
+      "hours": {
+        "min": 40,
+        "likely": 70,
+        "max": 120
+      },
+      "unitAr": "موقع",
+      "unitEn": "site"
+    },
+    {
+      "id": "copywriting",
+      "ar": "كتابة محتوى / كوبي",
+      "en": "Copywriting",
+      "keywords": [
+        "كوبي",
+        "كتابة محتوى",
+        "محتوى",
+        "نصوص",
+        "copywriting",
+        "copy",
+        "content writing",
+        "articles",
+        "مقالات"
+      ],
+      "hours": {
+        "min": 2,
+        "likely": 4,
+        "max": 7
+      },
+      "perUnit": true,
+      "unitAr": "صفحة/مقال",
+      "unitEn": "piece"
+    },
+    {
+      "id": "seo",
+      "ar": "سيو / تحسين محركات البحث",
+      "en": "SEO",
+      "keywords": [
+        "سيو",
+        "seo",
+        "تحسين محركات",
+        "keywords",
+        "كلمات مفتاحية"
+      ],
+      "hours": {
+        "min": 6,
+        "likely": 12,
+        "max": 24
+      },
+      "unitAr": "مشروع",
+      "unitEn": "project"
+    },
+    {
+      "id": "presentation",
+      "ar": "عرض تقديمي",
+      "en": "Presentation deck",
+      "keywords": [
+        "عرض تقديمي",
+        "بريزنتيشن",
+        "سلايدات",
+        "presentation",
+        "deck",
+        "slides",
+        "pitch deck"
+      ],
+      "hours": {
+        "min": 6,
+        "likely": 12,
+        "max": 20
+      },
+      "unitAr": "عرض",
+      "unitEn": "deck"
+    },
+    {
+      "id": "illustration",
+      "ar": "رسم / إيضاحات",
+      "en": "Illustration",
+      "keywords": [
+        "رسم",
+        "رسومات",
+        "إيضاحات",
+        "ايلستريشن",
+        "illustration",
+        "character design",
+        "شخصيات"
+      ],
+      "hours": {
+        "min": 4,
+        "likely": 8,
+        "max": 14
+      },
+      "perUnit": true,
+      "unitAr": "رسمة",
+      "unitEn": "illustration"
+    },
+    {
+      "id": "voiceover",
+      "ar": "تعليق صوتي",
+      "en": "Voice-over",
+      "keywords": [
+        "تعليق صوتي",
+        "فويس اوفر",
+        "voice over",
+        "voiceover",
+        "تسجيل صوتي"
+      ],
+      "hours": {
+        "min": 1,
+        "likely": 2,
+        "max": 4
+      },
+      "perUnit": true,
+      "unitAr": "مقطع",
+      "unitEn": "clip"
+    },
+    {
+      "id": "media_buying",
+      "ar": "إدارة حملات إعلانية",
+      "en": "Paid media buying",
+      "keywords": [
+        "ميديا باير",
+        "ادارة الحملات",
+        "إدارة الحملات",
+        "حملات اعلانية",
+        "حملات إعلانية",
+        "media buyer",
+        "ads manager",
+        "facebook ads",
+        "google ads",
+        "meta ads",
+        "الحملات",
+        "ادارة حسابات اعلانية",
+        "إدارة حسابات إعلانية",
+        "حملات"
+      ],
+      "hours": {
+        "min": 6,
+        "likely": 12,
+        "max": 20
+      },
+      "unitAr": "حملة",
+      "unitEn": "campaign"
+    },
+    {
+      "id": "ads_audit",
+      "ar": "مراجعة حسابات إعلانية",
+      "en": "Ads account audit",
+      "keywords": [
+        "مراجعة الحسابات الاعلانية",
+        "مراجعة حسابات",
+        "audit",
+        "تدقيق الحملات",
+        "تتبع التحويلات",
+        "ga4",
+        "pixel"
+      ],
+      "hours": {
+        "min": 4,
+        "likely": 8,
+        "max": 14
+      },
+      "unitAr": "مراجعة",
+      "unitEn": "audit"
+    },
+    {
+      "id": "game_dev",
+      "ar": "تطوير لعبة / تطبيق تفاعلي",
+      "en": "Game / interactive build",
+      "keywords": [
+        "لعبة",
+        "لعبه",
+        "كيرم",
+        "تطوير لعبة",
+        "game",
+        "unity",
+        "multiplayer",
+        "غرف صوتية"
+      ],
+      "hours": {
+        "min": 60,
+        "likely": 120,
+        "max": 220
+      },
+      "unitAr": "لعبة",
+      "unitEn": "game"
+    },
+    {
+      "id": "prototype_ux",
+      "ar": "نموذج تفاعلي / UX",
+      "en": "Interactive prototype / UX",
+      "keywords": [
+        "نموذج تفاعلي",
+        "بروتوتايب",
+        "prototype",
+        "ux",
+        "ui",
+        "تجربة المستخدم",
+        "واجهات"
+      ],
+      "hours": {
+        "min": 20,
+        "likely": 35,
+        "max": 60
+      },
+      "unitAr": "نموذج",
+      "unitEn": "prototype"
+    },
+    {
+      "id": "sales_outreach",
+      "ar": "مبيعات وتواصل مع عملاء",
+      "en": "Sales outreach",
+      "keywords": [
+        "مبيعات",
+        "سيلز",
+        "sales",
+        "تواصل مع عملاء",
+        "lead generation",
+        "ليدز",
+        "عملاء محتملين"
+      ],
+      "hours": {
+        "min": 8,
+        "likely": 15,
+        "max": 25
+      },
+      "unitAr": "باقة",
+      "unitEn": "package"
+    },
+    {
+      "id": "automation",
+      "ar": "أتمتة وربط أنظمة",
+      "en": "Automation / integrations",
+      "keywords": [
+        "أتمتة",
+        "اتمتة",
+        "automation",
+        "n8n",
+        "zapier",
+        "ربط",
+        "api"
+      ],
+      "hours": {
+        "min": 8,
+        "likely": 16,
+        "max": 30
+      },
+      "unitAr": "أتمتة",
+      "unitEn": "automation"
+    }
+  ]
+}

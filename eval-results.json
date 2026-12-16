@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "boards": 11,
+    "totalMs": 12,
+    "medianMs": 1,
+    "mappingRate": 0.894,
+    "priceSanity": "11/11",
+    "supply": {
+      "precision": 0.92,
+      "recall": 0.92
+    },
+    "pattern": {
+      "precision": 0.91,
+      "recall": 0.97
+    },
+    "crowded": {
+      "precision": 0.92,
+      "recall": 0.92
+    }
+  },
+  "rows": [
+    {
+      "id": "mostaql-2026-12-16",
+      "ms": 6,
+      "listings": 10,
+      "mapped": 10,
+      "dishes": 6,
+      "sides": 6,
+      "supply": {
+        "precision": 0.88,
+        "recall": 1,
+        "missed": [],
+        "extra": [
+          "prototype_ux"
+        ]
+      },
+      "pattern": {
+        "precision": 0.86,
+        "recall": 1,
+        "missed": [],
+        "extra": [
+          "price_transparency"
+        ]
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 0.67,
+        "missed": [
+          "logo"
+        ],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "design-board",
+      "ms": 2,
+      "listings": 5,
+      "mapped": 5,
+      "dishes": 2,
+      "sides": 5,
+      "supply": {
+        "precision": 0.5,
+        "recall": 0.33,
+        "missed": [
+          "social_post",
+          "reel"
+        ],
+        "extra": [
+          "video_edit"
+        ]
+      },
+      "pattern": {
+        "precision": 0.83,
+        "recall": 0.83,
+        "missed": [
+          "bilingual"
+        ],
+        "extra": [
+          "price_transparency"
+        ]
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "dev-board",
+      "ms": 1,
+      "listings": 5,
+      "mapped": 3,
+      "dishes": 1,
+      "sides": 3,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 0.67,
+        "recall": 1,
+        "missed": [],
+        "extra": [
+          "price_transparency"
+        ]
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "video-board",
+      "ms": 1,
+      "listings": 5,
+      "mapped": 5,
+      "dishes": 1,
+      "sides": 4,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "web-board",
+      "ms": 1,
+      "listings": 5,
+      "mapped": 4,
+      "dishes": 3,
+      "sides": 3,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "marketing-board",
+      "ms": 0,
+      "listings": 5,
+      "mapped": 5,
+      "dishes": 2,
+      "sides": 2,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": 0.67,
+        "recall": 1,
+        "missed": [],
+        "extra": [
+          "landing_page"
+        ]
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "empty-board",
+      "ms": 1,
+      "listings": 1,
+      "mapped": 0,
+      "dishes": 0,
+      "sides": 0,
+      "supply": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "single-listing",
+      "ms": 0,
+      "listings": 1,
+      "mapped": 1,
+      "dishes": 1,
+      "sides": 1,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "english-board",
+      "ms": 0,
+      "listings": 4,
+      "mapped": 4,
+      "dishes": 5,
+      "sides": 5,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "crowded-only",
+      "ms": 0,
+      "listings": 3,
+      "mapped": 2,
+      "dishes": 0,
+      "sides": 0,
+      "supply": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    },
+    {
+      "id": "retainer-board",
+      "ms": 0,
+      "listings": 3,
+      "mapped": 3,
+      "dishes": 3,
+      "sides": 1,
+      "supply": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "pattern": {
+        "precision": 1,
+        "recall": 1,
+        "missed": [],
+        "extra": []
+      },
+      "crowded": {
+        "precision": null,
+        "recall": null,
+        "missed": [],
+        "extra": []
+      },
+      "priceSanity": true
+    }
+  ]
+}
