@@ -512,16 +512,20 @@ function renderChecklist() {
   const kept = state.run.menu.dishes.filter((d) => !state.decisions.droppedDishes[d.id]);
   const edited = editedDishes();
   const missingReason = edited.filter((d) => !(state.decisions.reasons[d.id] || "").trim());
-  const items = [
-    { ok: kept.length > 0, label: t("check1") },
-    { ok: missingReason.length === 0, label: t("check2") + (edited.length ? ` (${edited.length})` : "") },
+  // Three gates. The acknowledgement is a checkbox in the page, not a list row,
+  // but it still has to gate publishing: that is the whole point of the checkpoint.
+  const gates = [
+    { ok: kept.length > 0, label: t("check1"), row: true },
+    { ok: missingReason.length === 0, label: t("check2") + (edited.length ? ` (${edited.length})` : ""), row: true },
+    { ok: !!state.decisions.ackGaps, label: t("check3"), row: false },
   ];
-  $("#checklist").innerHTML = items
-    .map((i) => `<li class="${i.ok ? "ok" : "no"}"><span class="ic">${i.ok ? "✓" : "○"}</span>${escapeHtml(i.label)}</li>`)
+  $("#checklist").innerHTML = gates
+    .filter((g) => g.row)
+    .map((g) => `<li class="${g.ok ? "ok" : "no"}"><span class="ic">${g.ok ? "✓" : "○"}</span>${escapeHtml(g.label)}</li>`)
     .join("");
   const ackEl = $("#ackGaps");
   if (ackEl) ackEl.checked = !!state.decisions.ackGaps;
-  $("#publishBtn").disabled = !items.every((i) => i.ok);
+  $("#publishBtn").disabled = !gates.every((g) => g.ok);
 }
 
 function publish() {
